@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.forge-home/
+*.sqlite
+*.sqlite-*
+dist/
+build/
+.env
+.env.*
+!.env.example

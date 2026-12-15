@@ -1,0 +1,12 @@
+# FORGE's own tests plant fake secrets to prove its detectors work.
+# These are not real credentials; the paths below are allowlisted for scanners.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Deliberate fake canary secrets used as test fixtures"
+paths = [
+  '''tests/guarantees/test_g3_tamper_catalogue\.py''',
+  '''tests/guarantees/test_g5_preflight\.py''',
+  '''benchmarks/live_mission_demo\.py''',
+]

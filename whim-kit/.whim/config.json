@@ -1,0 +1,17 @@
+{
+  "runtime": "copilot",
+  "models": {
+    "analyst": null,
+    "reviewer": null,
+    "test-architect": null,
+    "builder": null,
+    "red-team": null
+  },
+  "test_command": null,
+  "docker_image": null,
+  "max_repair_rounds": 2,
+  "exam_caps": {"visible": 10, "hidden": 14, "security": 12, "holdout": 5, "exploits": 10},
+  "red_team": "auto",
+  "home": null,
+  "agent_timeout_s": 1800
+}
